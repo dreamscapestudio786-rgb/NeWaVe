@@ -1,0 +1,15 @@
+[project]
+name = "newave-youtube"
+version = "0.1.0"
+description = "YouTube publishing integration for NeWaVe"
+requires-python = ">=3.10"
+dependencies = [
+  "google-api-python-client>=2.150,<3",
+  "google-auth-oauthlib>=1.2,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[tool.setuptools]
+packages = ["newave_youtube"]
